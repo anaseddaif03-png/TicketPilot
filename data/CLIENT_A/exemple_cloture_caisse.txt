@@ -1,0 +1,5 @@
+DOCUMENT FICTIF - exemple de démonstration.
+Problème : la clôture de caisse est impossible en fin de journée.
+Cause : un ticket de vente est resté en attente sur la caisse.
+Résolution : 1. Ouvrir la liste des tickets en attente. 2. Valider ou annuler le ticket concerné. 3. Relancer la clôture. 4. Vérifier que le total affiché correspond au montant compté.
+Si le blocage persiste : noter le numéro de caisse, l'heure et le message exact, puis transmettre au support.

@@ -5,6 +5,7 @@
 data/**
 !data/*/
 !data/*/.gitkeep
+!data/CLIENT_A/exemple_cloture_caisse.txt
 vectorstore/
 procedures_generees/
 historique_backup.json

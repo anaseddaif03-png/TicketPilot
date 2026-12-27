@@ -45,6 +45,14 @@ Python, Streamlit, LangChain, FAISS, Sentence Transformers, Mistral API (`mistra
 
 You need Python 3.10 or later and a [Mistral API key](https://console.mistral.ai/).
 
+### Quick start (Windows)
+
+Download the project, then double-click `start.bat`. It installs the libraries, asks for your Mistral key and an app password, indexes the documents and opens the app. A fictional sample document is included in `data/CLIENT_A`.
+
+On macOS or Linux, run `python3 start.py`.
+
+### Manual setup
+
 ```bash
 git clone https://github.com/anaseddaif03-png/TicketPilot.git
 cd TicketPilot
@@ -54,7 +62,7 @@ venv\Scripts\activate          # Windows
 pip install -r requirements.txt
 ```
 
-1. Copy `.env.example` to `.env`, then set `MISTRAL_API_KEY` and `APP_PASSWORD`.
+1. Copy `.env.example` to a new file named `.env` (never put real values in `.env.example`), then set `MISTRAL_API_KEY` and `APP_PASSWORD`.
 2. Put your documents in `data/CLIENT_A`, `data/CLIENT_B` and `data/CLIENT_C`.
 3. Build the index, then start the app:
 
@@ -69,11 +77,12 @@ To rebuild one client only: `python rag.py --rebuild CLIENT_A`
 
 | File | Role |
 | --- | --- |
+| `start.bat`, `start.py` | One-step launcher |
 | `app.py` | Streamlit interface |
 | `rag.py` | Index, retrieval and procedure generation |
 | `ingest.py` | Document reading and chunking |
 | `database.py` | Ticket history and statistics |
-| `data/` | Your documents, ignored by Git |
+| `data/` | Your documents, ignored by Git except the sample |
 
 ## Limitations
 
