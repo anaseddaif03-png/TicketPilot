@@ -1,0 +1,23 @@
+# Secrets
+.env
+
+# Client documents and generated content: never commit
+data/**
+!data/*/
+!data/*/.gitkeep
+vectorstore/
+procedures_generees/
+historique_backup.json
+*.db
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

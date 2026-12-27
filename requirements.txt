@@ -1,0 +1,20 @@
+streamlit
+langchain-core
+langchain-community
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+mistralai==1.5.0
+python-dotenv
+fpdf2
+plotly
+
+# Document readers
+pandas
+openpyxl
+xlrd
+pymupdf
+python-docx
+
+# Optional, video transcription (also needs ffmpeg installed):
+# openai-whisper
